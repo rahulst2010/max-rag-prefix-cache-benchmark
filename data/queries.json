@@ -1,0 +1,302 @@
+[
+ {
+  "qid": "q01",
+  "topic": "lockdown",
+  "text": "How did people react to the lockdown?"
+ },
+ {
+  "qid": "q02",
+  "topic": "lockdown",
+  "text": "What were people saying about staying at home during lockdown?"
+ },
+ {
+  "qid": "q03",
+  "topic": "lockdown",
+  "text": "How did the lockdown affect daily life?"
+ },
+ {
+  "qid": "q04",
+  "topic": "lockdown",
+  "text": "What did people think about the stay-at-home orders?"
+ },
+ {
+  "qid": "q05",
+  "topic": "lockdown",
+  "text": "How are people coping with lockdown restrictions?"
+ },
+ {
+  "qid": "q06",
+  "topic": "masks",
+  "text": "What did people say about wearing masks?"
+ },
+ {
+  "qid": "q07",
+  "topic": "masks",
+  "text": "How did people feel about mask mandates?"
+ },
+ {
+  "qid": "q08",
+  "topic": "masks",
+  "text": "What was the public opinion on face coverings?"
+ },
+ {
+  "qid": "q09",
+  "topic": "masks",
+  "text": "Were people supportive of wearing masks in public?"
+ },
+ {
+  "qid": "q10",
+  "topic": "masks",
+  "text": "What debates came up about masks?"
+ },
+ {
+  "qid": "q11",
+  "topic": "vaccine",
+  "text": "What were people saying about a COVID-19 vaccine?"
+ },
+ {
+  "qid": "q12",
+  "topic": "vaccine",
+  "text": "How did people feel about vaccine development?"
+ },
+ {
+  "qid": "q13",
+  "topic": "vaccine",
+  "text": "What hopes did people express about a vaccine?"
+ },
+ {
+  "qid": "q14",
+  "topic": "vaccine",
+  "text": "What concerns did people raise about a future vaccine?"
+ },
+ {
+  "qid": "q15",
+  "topic": "vaccine",
+  "text": "What was the discussion around vaccine trials?"
+ },
+ {
+  "qid": "q16",
+  "topic": "grocery",
+  "text": "How did the pandemic affect grocery shopping?"
+ },
+ {
+  "qid": "q17",
+  "topic": "grocery",
+  "text": "What did people say about panic buying in stores?"
+ },
+ {
+  "qid": "q18",
+  "topic": "grocery",
+  "text": "What problems did supermarkets face during the outbreak?"
+ },
+ {
+  "qid": "q19",
+  "topic": "grocery",
+  "text": "How did shopping habits change during the pandemic?"
+ },
+ {
+  "qid": "q20",
+  "topic": "grocery",
+  "text": "What did people tweet about empty shelves?"
+ },
+ {
+  "qid": "q21",
+  "topic": "schools",
+  "text": "How did the pandemic affect schools and students?"
+ },
+ {
+  "qid": "q22",
+  "topic": "schools",
+  "text": "What did people say about school closures?"
+ },
+ {
+  "qid": "q23",
+  "topic": "schools",
+  "text": "How did parents handle online learning?"
+ },
+ {
+  "qid": "q24",
+  "topic": "schools",
+  "text": "What concerns were raised about reopening schools?"
+ },
+ {
+  "qid": "q25",
+  "topic": "schools",
+  "text": "How did students cope with remote classes?"
+ },
+ {
+  "qid": "q26",
+  "topic": "work_from_home",
+  "text": "How did people adapt to working from home?"
+ },
+ {
+  "qid": "q27",
+  "topic": "work_from_home",
+  "text": "What did people say about remote work?"
+ },
+ {
+  "qid": "q28",
+  "topic": "work_from_home",
+  "text": "What challenges came with working from home?"
+ },
+ {
+  "qid": "q29",
+  "topic": "work_from_home",
+  "text": "How did the pandemic change the workplace?"
+ },
+ {
+  "qid": "q30",
+  "topic": "work_from_home",
+  "text": "What did employees tweet about home offices?"
+ },
+ {
+  "qid": "q31",
+  "topic": "hospitals",
+  "text": "What did people say about hospitals and ICU capacity?"
+ },
+ {
+  "qid": "q32",
+  "topic": "hospitals",
+  "text": "How were healthcare workers coping?"
+ },
+ {
+  "qid": "q33",
+  "topic": "hospitals",
+  "text": "What was being said about patients in intensive care?"
+ },
+ {
+  "qid": "q34",
+  "topic": "hospitals",
+  "text": "What measures supported COVID-19 patients in hospitals?"
+ },
+ {
+  "qid": "q35",
+  "topic": "hospitals",
+  "text": "How did people thank frontline medical staff?"
+ },
+ {
+  "qid": "q36",
+  "topic": "testing",
+  "text": "What did people say about COVID-19 testing?"
+ },
+ {
+  "qid": "q37",
+  "topic": "testing",
+  "text": "How did people feel about testing availability?"
+ },
+ {
+  "qid": "q38",
+  "topic": "testing",
+  "text": "What were the concerns about test results and delays?"
+ },
+ {
+  "qid": "q39",
+  "topic": "testing",
+  "text": "What was the discussion around testing and tracing?"
+ },
+ {
+  "qid": "q40",
+  "topic": "testing",
+  "text": "How did people talk about getting tested?"
+ },
+ {
+  "qid": "q41",
+  "topic": "economy",
+  "text": "How did the pandemic affect jobs and the economy?"
+ },
+ {
+  "qid": "q42",
+  "topic": "economy",
+  "text": "What did people say about unemployment during the outbreak?"
+ },
+ {
+  "qid": "q43",
+  "topic": "economy",
+  "text": "How were small businesses affected by the crisis?"
+ },
+ {
+  "qid": "q44",
+  "topic": "economy",
+  "text": "What worries did people express about the economy?"
+ },
+ {
+  "qid": "q45",
+  "topic": "economy",
+  "text": "What did people tweet about financial hardship?"
+ },
+ {
+  "qid": "q46",
+  "topic": "mental_health",
+  "text": "How did isolation affect people emotionally?"
+ },
+ {
+  "qid": "q47",
+  "topic": "mental_health",
+  "text": "What did people say about loneliness during quarantine?"
+ },
+ {
+  "qid": "q48",
+  "topic": "mental_health",
+  "text": "How did people look after their mental health in the pandemic?"
+ },
+ {
+  "qid": "q49",
+  "topic": "mental_health",
+  "text": "What emotions did people express during the lockdown?"
+ },
+ {
+  "qid": "q50",
+  "topic": "mental_health",
+  "text": "What did people tweet about staying positive?"
+ },
+ {
+  "qid": "q51",
+  "topic": "travel",
+  "text": "How did the pandemic affect travel?"
+ },
+ {
+  "qid": "q52",
+  "topic": "travel",
+  "text": "What did people say about cancelled flights and trips?"
+ },
+ {
+  "qid": "q53",
+  "topic": "travel",
+  "text": "How did people feel about travel restrictions?"
+ },
+ {
+  "qid": "q54",
+  "topic": "travel",
+  "text": "What was being said about borders and quarantine for travelers?"
+ },
+ {
+  "qid": "q55",
+  "topic": "travel",
+  "text": "What did people tweet about holidays and tourism?"
+ },
+ {
+  "qid": "q56",
+  "topic": "hygiene",
+  "text": "What did people say about hand washing and sanitizer?"
+ },
+ {
+  "qid": "q57",
+  "topic": "hygiene",
+  "text": "How did people talk about hygiene during the pandemic?"
+ },
+ {
+  "qid": "q58",
+  "topic": "hygiene",
+  "text": "What did people say about social distancing?"
+ },
+ {
+  "qid": "q59",
+  "topic": "hygiene",
+  "text": "What precautions did people recommend to stay safe?"
+ },
+ {
+  "qid": "q60",
+  "topic": "hygiene",
+  "text": "What advice did people share about staying safe?"
+ }
+]

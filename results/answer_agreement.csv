@@ -1,0 +1,12 @@
+comparison,similarity
+"chronological vs similarity (same server, repeat 0)",0.7707589864730835
+"canonical vs similarity (same server, repeat 0)",0.7827276587486267
+"canonical_no_ts vs similarity (same server, repeat 0)",0.7740606665611267
+"NOISE FLOOR: similarity, repeat 0 vs repeat 1 (same prompt asked twice)",0.92756587266922
+"NOISE FLOOR: chronological, repeat 0 vs repeat 1 (same prompt asked twice)",0.9281301498413086
+"NOISE FLOOR: canonical, repeat 0 vs repeat 1 (same prompt asked twice)",0.9212175011634827
+"NOISE FLOOR: canonical_no_ts, repeat 0 vs repeat 1 (same prompt asked twice)",0.9142243266105652
+similarity: caching_on vs caching_off (repeat 0),0.9286873936653137
+chronological: caching_on vs caching_off (repeat 0),0.9221880435943604
+canonical: caching_on vs caching_off (repeat 0),0.9353783130645752
+canonical_no_ts: caching_on vs caching_off (repeat 0),0.9010059833526611
